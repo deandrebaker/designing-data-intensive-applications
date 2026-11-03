@@ -5,7 +5,8 @@ Spaced-repetition items, worked by `/review`. They come from three places:
 - `/grill` misses
 - 3–5 core items per chapter, added at the end of `/grill` whether they were
   hit or missed — otherwise a clean chapter is never asked again
-- each chapter's "What I got wrong" section, moved in by `/close`
+- anything `/grade` finds materially wrong in an explainer, design problem or
+  mock
 
 ## Cycles
 
@@ -29,12 +30,12 @@ Every command that writes here uses exactly this:
 
 ```
 - [ch04] What does compaction actually reclaim, and what does it cost while running?
-  ref: ch04 "<heading copied from plan/toc.md>"
+  ref: ch04 "<heading copied from notes/ddia.md>"
   key: <one line, in the learner's own words>
   due: 5 | interval: 1 | misses: 1
 ```
 
-- `ref` — the chapter and a heading from `plan/toc.md`. Append ` verify` when
+- `ref` — the chapter and a heading from `notes/ddia.md`. Append ` verify` when
   the key rests on a correction Claude made without the book open. The learner
   checks it against the book and drops the tag; if the book disagrees, the
   book wins and the key is rewritten.
@@ -49,7 +50,7 @@ signal to slow down, not to prune.
 
 ## Open
 
-*(empty — first items arrive with chapter 1's `/grill` and `/close`)*
+*(empty — first items arrive with chapter 1's `/grill`)*
 
 ## Graduated
 

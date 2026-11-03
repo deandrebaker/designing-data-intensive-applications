@@ -14,81 +14,18 @@ Start the cycle for **chapter $1** of DDIA.
    table, scope notes and open questions (§5), and whether chapter $1 is a
    design-problem cycle (§6).
 
-3. Create these files if they don't exist. Each gets a stub with headings only
-   — no content, since the content must come from memory:
+3. Create `explainers/chNN.md` if it doesn't exist: the heading
+   `# <chapter title>, explained`, then a comment holding the audience (a
+   competent engineer who hasn't read DDIA), the constraint (no jargon
+   undefined in the same document) and the Feynman steps: write it from what
+   you understand first; where it stalls or reaches for jargon, that's a gap,
+   so go back to the book or the notes, then rewrite it simpler. For chapters
+   1–3, add that Connections is scored against systems they've built (rubric
+   dimension 5). No other content.
 
-   - `notes/chNN-<slug>.md` — exactly this, with the chapter's own title:
-
-     ```markdown
-     # Ch N — <chapter title>
-
-     ## Distillation (closed-book)
-
-     <!-- Book shut. 45 minutes. Full sentences, not fragments — a fragment
-          can't be wrong, which is how closed-book recall gets faked without
-          you noticing. Mark every claim [sure] or [shaky]. -->
-
-     ### The question this chapter answers
-
-     <!-- One sentence. If you can't write it, you didn't get the chapter. -->
-
-     ### Mechanisms
-
-     <!-- For each: what it does / how it works / what it costs.
-          The cost slot is mandatory. An empty one means you absorbed
-          marketing, not engineering — and it's exactly what the explainer
-          rubric scores in dimension 2. -->
-
-     ### Trade-offs
-
-     | Axis | One side | Other side | What decides |
-     |------|----------|------------|--------------|
-     |      |          |            |              |
-
-     ### When this breaks
-
-     <!-- Failure modes, and the conditions that trigger them. -->
-
-     ### Connections
-
-     <!-- What this changes about earlier chapters, about your own builds,
-          and about systems you've worked on. -->
-
-     ### Open questions
-
-     <!-- WRITE THESE BEFORE OPENING THE BOOK.
-          Things you're unsure of. Highest-value section in the file. -->
-
-     ## What I got wrong
-
-     <!-- Only after the above is done. 45 minutes. Open the book and correct
-          yourself here. Each correction cites the chapter and heading it
-          came from. While the book is open, copy this chapter's headings
-          into plan/toc.md.
-
-          Watch for two kinds:
-            - [shaky] that turned out right — you know more than you think
-            - [sure] that turned out wrong — the dangerous kind; raw
-              correctness hides these completely
-
-          /close moves every correction into review/queue.md. -->
-     ```
-
-     The sub-headings are deliberately *not* the chapter's own section
-     headings — organizing by the book's structure lets them reproduce a
-     table of contents without understanding anything.
-
-     Where a section will predictably be thin or empty for this chapter, say
-     so in its comment, so a short section doesn't read as bad recall. For
-     chapters 1–3, point Connections at systems they've built or run at work
-     — there are no earlier chapters to connect to yet.
-
-   - `explainers/chNN.md` — heading: `## <chapter title>, explained` plus a
-     reminder of the constraint: no jargon undefined in the same document.
-     For chapters 1–3, add that Connections is scored against systems they've
-     built (rubric dimension 5).
-   - `diagrams/chNN.md` — headings: `## From memory` (empty mermaid block) and
-     `## Reference` (left empty until after the from-memory attempt)
+   Leave `notes/ddia.md` alone. The learner copies chapter $1's headings in
+   from the book as they read. You don't know the 2nd edition's headings, so
+   any heading you wrote would be a guess.
 
    The build lives under `builds/`, which is the learner's; your edit tools are
    denied there. Tell them what to create instead: the build directory named
@@ -105,6 +42,9 @@ Start the cycle for **chapter $1** of DDIA.
 
 5. Then tell them, briefly:
    - the chapter's title
+   - the rhythm for phase 1: read one section, shut the book, write its notes
+     in `notes/ddia.md` under its heading copied exactly; the reread at the
+     end of the chapter is where they get fixed
    - the build goal in one or two sentences, and its 3.0h timebox — a
      checkpoint, not a cutoff (plan §4)
    - for spine chapters: write the scope note before any code
@@ -115,4 +55,4 @@ Start the cycle for **chapter $1** of DDIA.
      answer
 
 Do **not** summarize the chapter, preview its concepts, or explain what they're
-about to read. The first pass should be unspoiled.
+about to read. The first read should be unspoiled.

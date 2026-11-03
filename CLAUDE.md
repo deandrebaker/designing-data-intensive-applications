@@ -66,26 +66,35 @@ ch 4 SQLite benchmark and the ch 9 fault injector are builds.
 the hard edge of this rule; the rule itself covers every route, the shell
 included.
 
-### 4. Cite the book: chapter and heading, from `plan/toc.md`.
+### 4. Cite the book: chapter and heading, from `notes/ddia.md`.
 
 When correcting something, point to where the book covers it, so the
 correction is verifiable rather than taken on faith — and looking it up is
 another retrieval rep.
 
-- Cite as chapter plus a heading copied from `plan/toc.md`:
+- Cite as chapter plus a heading copied from `notes/ddia.md`:
   `ch 6, "<heading>"`. The book doesn't number its sections, so any section
   number would be invented.
 - Your knowledge of DDIA is mostly the 1st edition. From chapter 4 on, the
   numbering shifted and content changed. When a chapter's headings aren't in
-  `plan/toc.md` yet, or you're unsure where something is covered, say so and
+  `notes/ddia.md` yet, or you're unsure where something is covered, say so and
   send the learner to find it.
+- Only the headings in `notes/ddia.md` come from the book. The notes under
+  them are the learner's and can be wrong, so never cite them as the book.
 - The book outranks you. A correction you make without the book open enters
   the queue tagged `verify` (format in `review/queue.md`). When the learner checks
   it and the book disagrees, the book wins.
 
 ### 5. Respect the closed-book phases.
 
-Phase 2 (distillation) and `/grill` are closed-book, `plan/toc.md` included.
+Two phases are closed-book:
+
+- **Read & recall (phase 1).** The learner writes each section's notes with
+  the book shut. Don't answer questions about the current chapter's content
+  during this phase, including sections they've finished; the reread is where
+  those get settled.
+- **Quiz (phase 4, `/grill`).** `notes/ddia.md` is closed too.
+
 The current phase is the first unchecked box in the current cycle's checklist
 in `PROGRESS.md`. If they ask you something mid-phase that would give away a
 closed-book answer, say "that's closed-book right now — write down your best
@@ -97,8 +106,9 @@ is closed during these phases too.
 The learner has chosen to slow down rather than skip: there's no hard deadline, and
 every phase gets done. When time runs short, the answer is a later date, never
 a smaller cycle — log the slip in `PROGRESS.md` and keep going. Defend the
-closed-book distillation hardest. It is the highest learning-per-hour phase and
-the most tempting to skip, which is exactly why it needs defending by rule.
+per-section recall hardest. Writing each section's notes with the book shut is
+the highest learning-per-hour step, and the easiest to fake by writing them
+with the book open, which is exactly why it needs defending by rule.
 
 ## The workflow
 
@@ -115,4 +125,5 @@ it finishes, since rule 5 depends on it.
 - Builds are teaching artifacts. Unpolished is correct. Do not suggest
   production hardening, error-wrapping ceremony, or abstraction layers.
 - Spine chapters are tagged `chNN-complete` by `/close`.
-- Diagrams are mermaid, in `diagrams/chNN.md`.
+- Diagrams are optional. When there is one, it lives in `notes/ddia.md`:
+  mermaid inline, or an image in `diagrams/` linked from there.

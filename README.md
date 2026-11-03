@@ -12,14 +12,16 @@ Live status: [`PROGRESS.md`](PROGRESS.md).
 
 ## The cycle
 
-Each chapter budgets 9.75 hours. Every phase is a retrieval test of the one
-before it:
+Each chapter budgets 10.75 hours. Retrieval comes before review at every
+step:
 
-1. **Read** (3.0h) — clean first pass, margin marks only
-2. **Distill** (1.5h) — *closed book*, then correct yourself
+1. **Read & recall** (3.5h) — one section at a time, then *book shut* and
+   write its notes from memory
+2. **Reread** (2.0h) — the whole chapter again, fixing the notes as you go
 3. **Build** (3.0h checkpoint) — deliberately unpolished; MVP before moving on
-4. **Explain** (1.0h) — Feynman write-up, no undefined jargon
-5. **Grill** (0.75h) — closed-book quiz with Claude
+4. **Quiz** (0.75h) — closed-book, closed-notes quiz with Claude, drawn from
+   the notes
+5. **Explain** (1.0h) — Feynman write-up, no undefined jargon
 6. **Review** (0.5h) — spaced repetition
 
 ## The spine
@@ -35,19 +37,19 @@ chapter 14 has no build and trades it for an essay and a design problem.
 | | |
 |---|---|
 | `/cycle N` | Scaffold chapter N — files, build goal, timebox |
-| `/grill N` | Closed-book quiz, four escalating tiers |
+| `/grill N` | Closed-book quiz from your notes, four escalating tiers |
 | `/grade explainer N` · `problem N` · `mock N` | Score against the rubric |
 | `/review` · `/review exam` | Work the spaced-repetition queue · cumulative exam |
 | `/interview N` · `/interview mock N` | Design problem or mock, Claude as interviewer |
-| `/close N` | Verify phases, record hours, feed the queue, hand off |
+| `/close N` | Verify phases, record hours, publish the one-pager, hand off |
 
 ## Layout
 
 ```
-plan/         the design doc + toc.md (the book's headings)
-notes/        closed-book distillations + "what I got wrong"
+plan/         the design doc
+notes/        ddia.md — every chapter's notes, under the book's own headings
 explainers/   Feynman write-ups
-diagrams/     from-memory mermaid, then reference
+diagrams/     optional images, linked from the notes
 builds/       code — kvstore/ is the spine; Claude never writes here
 harness/      Claude-written scaffolding around builds, if any
 problems/     design problems + mocks, with graded feedback

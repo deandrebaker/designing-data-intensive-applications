@@ -44,11 +44,11 @@ cycles without a design problem, the design-problem line is plain text
 ("- Design problem — n/a"), not a box.
 
 ```
-- [ ] 1. Read (3.0h)           — first pass clean, second pass on marks only
-- [ ] 2. Distill (1.5h)        — CLOSED BOOK, then 'what I got wrong'
+- [ ] 1. Read & recall (3.5h)  — per section: read it, CLOSED BOOK, write its notes
+- [ ] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
 - [ ] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck; spine: scope note first, MVP done
-- [ ] 4. Explain (1.0h)        — no undefined jargon
-- [ ] 5. Grill (0.75h)         — /grill N
+- [ ] 4. Quiz (0.75h)          — /grill N, CLOSED BOOK and notes
+- [ ] 5. Explain (1.0h)        — Feynman; no undefined jargon
 - [ ] 6. Review (0.5h)         — /review
 - [ ] Design problem (1.25h)   — /interview N, /grade problem N, post-mortem
 - [ ] Closed                   — /close N (tags spine chapters 4–10, 13)
@@ -59,9 +59,9 @@ cycles without a design problem, the design-problem line is plain text
 Filled in by `/close`. After chapter 3, compare against the budget and re-set
 it (plan §4).
 
-| Ch | Read | Distill | Build | Explain | Grill | Review | Problem | Total | Days |
-|----|------|---------|-------|---------|-------|--------|---------|-------|------|
-| *Budget* | 3.0 | 1.5 | 3.0 | 1.0 | 0.75 | 0.5 | 1.25 | 9.75 (+1.25) | — |
+| Ch | Read & recall | Reread | Build | Quiz | Explain | Review | Problem | Total | Days |
+|----|---------------|--------|-------|------|---------|--------|---------|-------|------|
+| *Budget* | 3.5 | 2.0 | 3.0 | 0.75 | 1.0 | 0.5 | 1.25 | 10.75 (+1.25) | — |
 | 1 | | | | | | | | | |
 | 2 | | | | | | | | | |
 | 3 | | | | | | | | | |
@@ -144,11 +144,11 @@ criterion 5.
 
 ### Ch 1 — Trade-Offs in Data Systems Architecture (started Sep 14, 2026)
 
-- [x] 1. Read (3.0h)           — first pass clean, second pass on marks only
-- [x] 2. Distill (1.5h)        — CLOSED BOOK, then 'what I got wrong'
-- [ ] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck
-- [ ] 4. Explain (1.0h)        — no undefined jargon
-- [ ] 5. Grill (0.75h)         — /grill 1
+- [x] 1. Read & recall (3.5h)  — per section: read it, CLOSED BOOK, write its notes
+- [x] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
+- [x] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck
+- [ ] 4. Quiz (0.75h)          — /grill 1, CLOSED BOOK and notes
+- [ ] 5. Explain (1.0h)        — Feynman; no undefined jargon
 - [ ] 6. Review (0.5h)         — /review
 - Design problem — n/a this cycle
 - [ ] Closed                   — /close 1 (no tag, standalone build)
@@ -174,3 +174,12 @@ Running notes — slips, decisions, anything that changes the plan.
   from `plan/toc.md`, and `builds/` is protected by a deny rule. New `/close`
   and `/interview` commands; actual-hours, mock-interview and exam tracking
   added here.
+- **2026-11-01** — Chapter cycle reworked. Read and Distill become Read &
+  recall (each section's notes written from memory right after reading it)
+  and Reread (the whole chapter again, fixing the notes as you go). The quiz
+  now comes before the explainer and draws its questions from the notes. All
+  notes live in one untemplated file, `notes/ddia.md` (was `plan/toc.md`).
+  Reread corrections aren't tracked, and diagrams are optional. Budget 9.75h
+  → 10.75h. Ch 1 is converted: its notes are in `notes/ddia.md`, and the old
+  `notes/ch01-trade-offs.md` is in git history (881e7dd). Build ticked: done
+  Oct 1.
