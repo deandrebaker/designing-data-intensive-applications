@@ -37,7 +37,7 @@ chapter 14 has no build and trades it for an essay and a design problem.
 | | |
 |---|---|
 | `/cycle N` | Scaffold chapter N — files, build goal, timebox |
-| `/grill N` | Closed-book quiz from your notes, four escalating tiers |
+| `/quiz N` | Closed-book quiz from your notes, four escalating tiers |
 | `/grade explainer N` · `problem N` · `mock N` | Score against the rubric |
 | `/review` · `/review exam` | Work the spaced-repetition queue · cumulative exam |
 | `/interview N` · `/interview mock N` | Design problem or mock, Claude as interviewer |

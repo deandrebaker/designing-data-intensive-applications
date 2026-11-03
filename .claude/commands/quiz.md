@@ -3,7 +3,7 @@ description: Closed-book quiz on a chapter, drawn from the learner's notes, esca
 argument-hint: <chapter number>
 ---
 
-Grill the learner on **chapter $1**. This is phase 4, the quiz. It's
+Quiz the learner on **chapter $1**. This is phase 4. It's
 closed-book and closed-notes: say so at the start, and hold the line if they
 try to look something up mid-session, `notes/ddia.md` included.
 
@@ -50,7 +50,7 @@ tier 4 at the kvstore as a whole and at their chapter 14 critique.
 ## After
 
 1. Give a short, honest read: what's solid, what's shaky, and the single
-   concept to re-read before moving on. The grill is over; the book and the
+   concept to re-read before moving on. The quiz is over; the book and the
    notes can open.
 2. Add items to `review/queue.md`, in the format defined there, due cycle
    $1 + 1 at interval 1:

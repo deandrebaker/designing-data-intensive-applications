@@ -2,8 +2,8 @@
 
 Spaced-repetition items, worked by `/review`. They come from three places:
 
-- `/grill` misses
-- 3–5 core items per chapter, added at the end of `/grill` whether they were
+- `/quiz` misses
+- 3–5 core items per chapter, added at the end of `/quiz` whether they were
   hit or missed — otherwise a clean chapter is never asked again
 - anything `/grade` finds materially wrong in an explainer, design problem or
   mock
@@ -50,7 +50,7 @@ signal to slow down, not to prune.
 
 ## Open
 
-*(empty — first items arrive with chapter 1's `/grill`)*
+*(empty — first items arrive with chapter 1's `/quiz`)*
 
 ## Graduated
 

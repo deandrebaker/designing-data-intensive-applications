@@ -59,7 +59,7 @@ of real numbers.
 | 1 | **Read & recall (closed-book)** | 3.5h | One section at a time: read the text under one heading, shut the book, then copy the heading into `notes/ddia.md` exactly and write that section's notes under it from memory. Then the next section. No note-taking with the book open — transcription feels productive and teaches little. Where something confuses you, mark it and move on; the reread settles it. A diagram is optional. |
 | 2 | **Reread** | 2.0h | Read the whole chapter again, book open, and fix the notes as you go: what's wrong, what's missing, what's muddled. |
 | 3 | **Build (timeboxed)** | 3.0h | The chapter's Go exercise. Unpolished by design — the goal is to hit the wall the chapter describes. When the 3h box expires, stop and write in `NOTES.md` where you got stuck and what's left, then keep going until the build's MVP is done (§5). The timebox is a checkpoint, not a cutoff. |
-| 4 | **Quiz (with Claude, closed-book)** | 0.75h | `/grill N`, with the book and the notes shut. Questions come from your notes, and the last tier attacks your build. Misses, plus 3–5 core items for the chapter, go into the retrieval queue. |
+| 4 | **Quiz (with Claude, closed-book)** | 0.75h | `/quiz N`, with the book and the notes shut. Questions come from your notes, and the last tier attacks your build. Misses, plus 3–5 core items for the chapter, go into the retrieval queue. |
 | 5 | **Explain (Feynman)** | 1.0h | `explainers/chNN.md`, aimed at a competent engineer who has not read DDIA. Write it from what you understand first. Wherever it stalls or reaches for jargon, that's a gap: go back to the book or your notes, then rewrite it simpler. Constraint: no jargon you cannot define in the same document. |
 | 6 | **Spaced review** | 0.5h | Work the due items in `review/queue.md` cold. |
 
@@ -248,7 +248,7 @@ cycles count chapters, not weeks (§10).
 ├── review/queue.md        # spaced-repetition retrieval queue
 └── .claude/
     ├── settings.json      # denies Claude's file edits under builds/
-    ├── commands/          # /cycle /grill /grade /review /interview /close
+    ├── commands/          # /cycle /quiz /grade /review /interview /close
     └── rubrics/           # explainer + design-problem rubrics
 ```
 
@@ -259,7 +259,7 @@ cycles count chapters, not weeks (§10).
 | Command | Behaviour |
 |---------|-----------|
 | `/cycle N` | Scaffold chapter N: create the explainer stub, update `PROGRESS.md`, state the build goal and timebox, restate any open question from §5. Stops if chapter N−1 isn't closed. |
-| `/grill N` | Closed-book, closed-notes quiz drawn from your notes, in four escalating tiers: **recall** the mechanism → **apply** it to a scenario → **argue** the tradeoff → **adversarial** (e.g. "your chapter 6 replication drops writes under this partition; why, and what did the book tell you that you ignored?"). Every miss, plus 3–5 core items, goes into `review/queue.md`. |
+| `/quiz N` | Closed-book, closed-notes quiz drawn from your notes, in four escalating tiers: **recall** the mechanism → **apply** it to a scenario → **argue** the tradeoff → **adversarial** (e.g. "your chapter 6 replication drops writes under this partition; why, and what did the book tell you that you ignored?"). Every miss, plus 3–5 core items, goes into `review/queue.md`. |
 | `/grade explainer N` / `problem N` / `mock N` | Score against the relevant rubric, with specific textual evidence for every score. |
 | `/review` | Pull due items from the retrieval queue and quiz them cold; update intervals. `/review exam` runs the cumulative exam (§7). |
 | `/interview N` / `/interview mock N` | Claude plays interviewer for a design problem or mock, revealing requirements only when asked. |
@@ -289,7 +289,7 @@ cycles count chapters, not weeks (§10).
 `review/queue.md` holds retrieval items. Its header is the single source of
 truth for the item format and interval rules. In short:
 
-- **Sources:** `/grill` misses; 3–5 core items per chapter added by `/grill`
+- **Sources:** `/quiz` misses; 3–5 core items per chapter added by `/quiz`
   whether hit or missed, so a clean chapter still gets reviewed; and anything
   `/grade` finds materially wrong. Corrections made during the reread aren't
   tracked separately: the quiz is what tests whether they stuck.
@@ -345,10 +345,10 @@ authoritative text; in short, it instructs Claude to:
 |------|------------|
 | Build debt compounds — a skipped chapter-6 build blocks chapter 7 | Nothing is skipped: a spine cycle doesn't close until its MVP is done, and the scope note (§5) builds what the next chapter needs first. The schedule slides instead. |
 | Open-ended slippage — with no deadline, the plan drifts indefinitely | Actual hours and slips are logged every cycle, and the budgets are re-set after chapter 3, so the projected end date stays honest |
-| Per-section recall quietly turns into note-taking with the book open, because recall is uncomfortable | It comes first, before the fun part (the build); `/grill` is closed-book and closed-notes, so transcribed notes show up immediately as a bad session |
+| Per-section recall quietly turns into note-taking with the book open, because recall is uncomfortable | It comes first, before the fun part (the build); `/quiz` is closed-book and closed-notes, so transcribed notes show up immediately as a bad session |
 | Chapter 10 (Raft) overruns badly | Scope settled in its scope note before the chapter starts; the schedule slides rather than the build shrinking |
 | Grading drifts encouraging over time | Rubrics demand textual evidence per score; a score changes mid-session only when Claude misread text written before the grade; scores are tracked across all fourteen chapters in `PROGRESS.md` for you to read as a trend |
-| Claude corrects toward the 1st edition, or invents a citation | Citations only from headings in `notes/ddia.md`; `/grill` draws its questions from your notes, not Claude's memory of the book; corrections made without the book open are tagged `verify`; the book outranks Claude |
+| Claude corrects toward the 1st edition, or invents a citation | Citations only from headings in `notes/ddia.md`; `/quiz` draws its questions from your notes, not Claude's memory of the book; corrections made without the book open are tagged `verify`; the book outranks Claude |
 | Motivation decay around chapters 9–10, the hardest stretch | These are also the highest-payoff chapters; the compounding spine means quitting there leaves a visibly unfinished system |
 
 ## 13. Non-goals

@@ -11,12 +11,12 @@ How a chapter gets in here (plan §4):
 2. **Reread.** At the end of the chapter, read it all again with the book open
    and fix the notes as you go.
 
-Claude cites only headings that appear here (`CLAUDE.md` rule 4), and `/grill`
+Claude cites only headings that appear here (`CLAUDE.md` rule 4), and `/quiz`
 draws its questions from the notes. The headings have to come from the book,
 not from Claude: Claude's knowledge of DDIA is mostly the 1st edition, whose
 chapter numbers and content differ.
 
-Closed during `/grill`.
+Closed during `/quiz`.
 
 ## 1 — Trade-Offs in Data Systems Architecture
 

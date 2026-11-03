@@ -47,7 +47,7 @@ cycles without a design problem, the design-problem line is plain text
 - [ ] 1. Read & recall (3.5h)  — per section: read it, CLOSED BOOK, write its notes
 - [ ] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
 - [ ] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck; spine: scope note first, MVP done
-- [ ] 4. Quiz (0.75h)          — /grill N, CLOSED BOOK and notes
+- [ ] 4. Quiz (0.75h)          — /quiz N, CLOSED BOOK and notes
 - [ ] 5. Explain (1.0h)        — Feynman; no undefined jargon
 - [ ] 6. Review (0.5h)         — /review
 - [ ] Design problem (1.25h)   — /interview N, /grade problem N, post-mortem
@@ -147,7 +147,7 @@ criterion 5.
 - [x] 1. Read & recall (3.5h)  — per section: read it, CLOSED BOOK, write its notes
 - [x] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
 - [x] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck
-- [ ] 4. Quiz (0.75h)          — /grill 1, CLOSED BOOK and notes
+- [ ] 4. Quiz (0.75h)          — /quiz 1, CLOSED BOOK and notes
 - [ ] 5. Explain (1.0h)        — Feynman; no undefined jargon
 - [ ] 6. Review (0.5h)         — /review
 - Design problem — n/a this cycle

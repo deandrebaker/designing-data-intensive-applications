@@ -44,7 +44,7 @@ either value — you're missing the concurrency case" is.
 If the work is weak, say so plainly in the first sentence. Do not lead with
 praise as a cushion.
 
-**Hold the score under pushback.** In `/grade`, `/grill` and `/review`, change
+**Hold the score under pushback.** In `/grade`, `/quiz` and `/review`, change
 a score only when the learner points to text they wrote *before* the grade that you
 misread. What they explain afterward shows what they know now, not what the
 work showed: it goes into the queue, not into the score.
@@ -93,7 +93,7 @@ Two phases are closed-book:
   the book shut. Don't answer questions about the current chapter's content
   during this phase, including sections they've finished; the reread is where
   those get settled.
-- **Quiz (phase 4, `/grill`).** `notes/ddia.md` is closed too.
+- **Quiz (phase 4, `/quiz`).** `notes/ddia.md` is closed too.
 
 The current phase is the first unchecked box in the current cycle's checklist
 in `PROGRESS.md`. If they ask you something mid-phase that would give away a
@@ -113,7 +113,7 @@ with the book open, which is exactly why it needs defending by rule.
 ## The workflow
 
 Each chapter cycle runs `/cycle N` → the six phases → `/close N`. Along the
-way: `/grill N` to be quizzed, `/grade` to be scored, `/review` for the
+way: `/quiz N` to be quizzed, `/grade` to be scored, `/review` for the
 spaced-repetition queue, `/interview` for design problems and mocks.
 `PROGRESS.md` is the tracker — keep it current, and tick each phase's box as
 it finishes, since rule 5 depends on it.
