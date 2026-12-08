@@ -68,7 +68,7 @@ Closed during `/quiz`.
 | Property            | OLTP                                            | OLAP                                       |
 | ------------------- | ----------------------------------------------- | ------------------------------------------ |
 | Main read pattern   | Point queries (fetch individual records by key) | Aggregate over large number of records     |
-| Main write pattern  | Create, update, and delete individual records   | Bulk import (ETL) or even stream           |
+| Main write pattern  | Create, update, and delete individual records   | Bulk import (ETL) or event stream          |
 | Human user example  | End user of a web/mobile application            | Internal analyst, for decision support     |
 | Machine use example | Checking if an action is authorized             | Detecting fraud/abuse patterns             |
 | Type of queries     | Fixed, predefined by application                | Arbitrary, ad-hoc, exploration by analysts |
