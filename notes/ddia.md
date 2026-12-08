@@ -289,7 +289,7 @@ Closed during `/quiz`.
   - Challenges with maintaining backwards compatibility while evolving the API
   - Unnecessary overhead for small organizations with fewer teams
 
-- Serverless architecture: Also known as function as a service (FaaS), allows the CSP to manage the infrastructure needed to execute code based on incoming requests
+- Serverless architecture: Also known as function-as-a-service (FaaS), allows the CSP to manage the infrastructure needed to execute code based on incoming requests
 - Benefits of serverless architecture:
   - Automatically allocating and freeing hardware resources as needed
   - Pay only for code execution time using metered billing
@@ -304,7 +304,7 @@ Closed during `/quiz`.
   - Use case: Supercomputers are used by compute-intensive applications to solve complex problems quickly, while cloud computing systems are used by data-intensive applications to provide high availability to serve user requests
   - State management: Supercomputers run large batch jobs that save their state to disk from time to time, while cloud computing systems save their state to disk in real-time
   - Recovering: When a node fails, entire supercomputer is stopped so the faulty node can be repaired, while cloud computing systems are designed to continue serving requests while the faulty node is repaired
-  - Communication Supercomputers typically communicate with shared memory and remote direct memory access (RDMA) for high bandwidth low latency memory, but requires a high level of trust among users of the system. Cloud computing systems share networks that are untrusting, so security mechanisms are required
+  - Communication: Supercomputers typically communicate with shared memory and remote direct memory access (RDMA) for high bandwidth low latency memory, but requires a high level of trust among users of the system. Cloud computing systems share networks that are untrusting, so security mechanisms are required
   - Network topology: Supercomputers use specialized network topologies, such as multidimensional meshes and toruses, for better performance with high performance computing communication patterns. Cloud datacenter networks are based on IP and Ethernet, and are arranged in Clos topologies for high bisection bandwidth
   - Geographic distribution: Supercomputing nodes are usually close together, while cloud computing nodes can be distributed across the globe
 
