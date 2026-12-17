@@ -125,5 +125,3 @@ it finishes, since rule 5 depends on it.
 - Builds are teaching artifacts. Unpolished is correct. Do not suggest
   production hardening, error-wrapping ceremony, or abstraction layers.
 - Spine chapters are tagged `chNN-complete` by `/close`.
-- Diagrams are optional. When there is one, it lives in `notes/chNN.md`:
-  mermaid inline, or an image in `diagrams/` linked from there.

@@ -1,6 +1,6 @@
 # DDIA Learning Plan — Design
 
-**Date:** 2026-09-13 (remapped 2026-09-13 for the 2nd edition; revised 2026-09-26 after review; chapter cycle reworked 2026-11-01 for per-section recall notes; explain phase reworked 2026-12-16 as a spoken conversation)
+**Date:** 2026-09-13 (remapped 2026-09-13 for the 2nd edition; revised 2026-09-26 after review; chapter cycle reworked 2026-11-01 for per-section recall notes; explain phase reworked 2026-12-16 as a spoken conversation, and optional diagrams dropped)
 **Author:** deandrebaker (with Claude)
 **Status:** Approved design, scaffolded
 **Edition:** 2nd (Kleppmann & Riccomini, Feb 2026) — 14 chapters
@@ -57,7 +57,7 @@ of real numbers.
 
 | # | Phase | Budget | Output |
 |---|-------|--------|--------|
-| 1 | **Read & recall (closed-book)** | 3.5h | One section at a time: read the text under one heading, shut the book, then copy the heading into `notes/chNN.md` exactly and write that section's notes under it from memory. Then the next section. No note-taking with the book open — transcription feels productive and teaches little. Where something confuses you, mark it and move on; the reread settles it. A diagram is optional. |
+| 1 | **Read & recall (closed-book)** | 3.5h | One section at a time: read the text under one heading, shut the book, then copy the heading into `notes/chNN.md` exactly and write that section's notes under it from memory. Then the next section. No note-taking with the book open — transcription feels productive and teaches little. Where something confuses you, mark it and move on; the reread settles it. |
 | 2 | **Reread** | 2.0h | Read the whole chapter again, book open, and fix the notes as you go: what's wrong, what's missing, what's muddled. |
 | 3 | **Build (timeboxed)** | 3.0h | The chapter's Go exercise. Unpolished by design — the goal is to hit the wall the chapter describes. When the 3h box expires, stop and write in `NOTES.md` where you got stuck and what's left, then keep going until the build's MVP is done (§5). The timebox is a checkpoint, not a cutoff. |
 | 4 | **Quiz (with Claude, closed-book)** | 0.75h | `/quiz N`, with the book and the notes shut. Questions come from your notes, and the last tier attacks your build. Misses, plus 3–5 core items for the chapter, go into the retrieval queue. |
@@ -236,7 +236,6 @@ cycles count chapters, not weeks (§10).
 ├── plan/                  # this design doc
 ├── notes/chNN.md          # one per chapter: the book's headings, your notes under each
 ├── debriefs/chNN.md       # notes from the explain conversations
-├── diagrams/              # optional images, linked from the notes
 ├── builds/                # all yours: Claude reviews, never writes
 │   ├── ch01-row-vs-column/
 │   ├── ch02-latency-harness/
@@ -305,16 +304,11 @@ they disagree.
 
 ### Visuals
 
-Two distinct uses, not to be conflated:
-
-- **Diagrams in the notes** are an optional *learning tool*. Draw one when a
-  mechanism is easier to see than to say, ideally from memory during recall:
-  the value is in the act of drawing.
-- **Reference one-pagers** are the *review tool*. `/close` publishes a visual
-  one-pager per chapter as a shareable artifact — mechanism drawn properly,
-  failure modes, tradeoff table — built only from your notes and any diagrams
-  they link, never from Claude's memory of the book, so review never drills
-  Claude's errors. Consulted during `/review`.
+**Reference one-pagers** are the *review tool*. `/close` publishes a visual
+one-pager per chapter as a shareable artifact — mechanism drawn properly,
+failure modes, tradeoff table — built only from your notes, never from
+Claude's memory of the book, so review never drills Claude's errors.
+Consulted during `/review`.
 
 ## 11. Claude's role (`CLAUDE.md`)
 

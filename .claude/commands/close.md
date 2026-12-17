@@ -43,10 +43,10 @@ never shortens a cycle.
 
 5. **Publish the reference one-pager** (plan §10): the chapter's mechanism
    drawn properly, its failure modes, a tradeoff table. Build it only from
-   chapter $1's notes, `notes/chNN.md`, and any diagrams they link. Anything
-   not in their files stays out — filling gaps from your memory of the book
-   would put your errors into their review material. Publish it as an artifact
-   and add its link to the chapter's cycle log entry.
+   chapter $1's notes, `notes/chNN.md`. Anything not in their notes stays
+   out — filling gaps from your memory of the book would put your errors
+   into their review material. Publish it as an artifact and add its link to
+   the chapter's cycle log entry.
 
 6. **Close and hand off.** In `PROGRESS.md`: status ✓ closed, Actual end date,
    Closed ticked. Then tell the learner, briefly, what the next cycle inherits:

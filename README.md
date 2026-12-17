@@ -50,7 +50,6 @@ chapter 14 has no build and trades it for an essay and a design problem.
 plan/         the design doc
 notes/        chNN.md — one file per chapter, notes under the book's own headings
 debriefs/     notes from the explain conversations
-diagrams/     optional images, linked from the notes
 builds/       code — kvstore/ is the spine; Claude never writes here
 harness/      Claude-written scaffolding around builds, if any
 problems/     design problems + mocks, with graded feedback

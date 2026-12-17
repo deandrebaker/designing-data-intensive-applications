@@ -171,3 +171,6 @@ Running notes — slips, decisions, anything that changes the plan.
   each goes into the queue. The explainer rubric, `/grade explainer` and the
   explainer-scores table are gone; success criterion 3 rewritten. Budget
   unchanged at 1.0h. Ch 1's explainer stub is now a debrief stub.
+- **2026-12-16** — Optional diagrams dropped from the plan: no diagrams in the
+  notes and no `diagrams/` folder. The reference one-pagers `/close`
+  publishes stay, and are now the plan's only visual.
