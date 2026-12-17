@@ -123,7 +123,7 @@ criterion 5.
 
 - [x] 1. Read & recall (3.5h)  — per section: read it, CLOSED BOOK, write its notes
 - [x] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
-- [x] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck
+- [ ] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck
 - [ ] 4. Quiz (0.75h)          — /quiz 1, CLOSED BOOK and notes
 - [ ] 5. Explain (1.0h)        — out loud to a non-technical person; debrief what I fumbled
 - [ ] 6. Review (0.5h)         — /review
@@ -174,3 +174,9 @@ Running notes — slips, decisions, anything that changes the plan.
 - **2026-12-16** — Optional diagrams dropped from the plan: no diagrams in the
   notes and no `diagrams/` folder. The reference one-pagers `/close`
   publishes stay, and are now the plan's only visual.
+- **2026-12-17** — Ch 1 Build unticked after a review of its `NOTES.md`. The
+  load copied SMART values by position into a table with all 255 attributes,
+  while the CSVs carry only 93, so `smart_187/188/197/198_raw` are NULL in
+  all 30.6M rows and the 3–6 column results measure averages over nothing.
+  Redoing the experiment before `/quiz 1`; the cycle is back in the Build
+  phase.
