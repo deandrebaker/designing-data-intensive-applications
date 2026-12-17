@@ -48,7 +48,7 @@ cycles without a design problem, the design-problem line is plain text
 - [ ] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
 - [ ] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck; spine: scope note first, MVP done
 - [ ] 4. Quiz (0.75h)          — /quiz N, CLOSED BOOK and notes
-- [ ] 5. Explain (1.0h)        — Feynman; no undefined jargon
+- [ ] 5. Explain (1.0h)        — out loud to a non-technical person; debrief what I fumbled
 - [ ] 6. Review (0.5h)         — /review
 - [ ] Design problem (1.25h)   — /interview N, /grade problem N, post-mortem
 - [ ] Closed                   — /close N (tags spine chapters 4–10, 13)
@@ -76,29 +76,6 @@ it (plan §4).
 | 12 | | | | | | | | | |
 | 13 | | | | | | | | | |
 | 14 | | | | | | | | | |
-
-## Explainer scores
-
-Scored by `/grade`, each explainer on its own text — read the column trends
-yourself. For chapters 1–3, Connections is scored against systems you've
-built, since there are no earlier chapters yet.
-
-| Ch | Mechanism | Tradeoffs | Jargon | Failures | Connections | Mean |
-|----|-----------|-----------|--------|----------|-------------|------|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
-| 6 | | | | | | |
-| 7 | | | | | | |
-| 8 | | | | | | |
-| 9 | | | | | | |
-| 10 | | | | | | |
-| 11 | | | | | | |
-| 12 | | | | | | |
-| 13 | | | | | | |
-| 14 | | | | | | |
 
 ## Design problem scores
 
@@ -148,7 +125,7 @@ criterion 5.
 - [x] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
 - [x] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck
 - [ ] 4. Quiz (0.75h)          — /quiz 1, CLOSED BOOK and notes
-- [ ] 5. Explain (1.0h)        — Feynman; no undefined jargon
+- [ ] 5. Explain (1.0h)        — out loud to a non-technical person; debrief what I fumbled
 - [ ] 6. Review (0.5h)         — /review
 - Design problem — n/a this cycle
 - [ ] Closed                   — /close 1 (no tag, standalone build)
@@ -187,3 +164,10 @@ Running notes — slips, decisions, anything that changes the plan.
   `notes/ch01.md` to `notes/ch14.md`, with headings promoted a level so each
   chapter title is its file's `#`. Its preamble is now `notes/README.md`.
   References in `CLAUDE.md`, the plan, the commands and the queue updated.
+- **2026-12-16** — Explain phase reworked. The written Feynman explainer is
+  replaced by explaining the chapter out loud to a non-technical person who
+  can ask questions. Afterwards, a debrief in `debriefs/chNN.md` (was
+  `explainers/`) lists each question fumbled with the book's answer, and
+  each goes into the queue. The explainer rubric, `/grade explainer` and the
+  explainer-scores table are gone; success criterion 3 rewritten. Budget
+  unchanged at 1.0h. Ch 1's explainer stub is now a debrief stub.

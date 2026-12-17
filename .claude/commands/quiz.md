@@ -60,5 +60,5 @@ tier 4 at the kvstore as a whole and at their chapter 14 critique.
    The learner writes each `key`: ask for one line in their own words and record
    it verbatim. Tag `verify` on any item whose key rests on a correction you
    made — it came from you, not the book.
-3. Tick Quiz in chapter $1's checklist in `PROGRESS.md`. The explainer comes
-   next.
+3. Tick Quiz in chapter $1's checklist in `PROGRESS.md`. The explain
+   conversation comes next.

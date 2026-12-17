@@ -14,8 +14,10 @@ never shortens a cycle.
    - Build — the build's `NOTES.md` says where they got stuck. Spine chapters:
      the scope note exists, and the learner confirms its MVP is done.
    - Quiz — ticked, and chapter $1 has items in `review/queue.md`.
-   - Explain — `explainers/chNN.md` is written and its scores are in
-     `PROGRESS.md`.
+   - Explain — `debriefs/chNN.md` has the debrief, and every question it
+     lists is in `review/queue.md`. A debrief with no questions isn't
+     unfinished, but say so: it usually means the conversation stayed
+     shallow.
    - Design problem (plan §6 cycles only) — graded, with a post-mortem.
    - Review — ticked; ask if unsure.
 

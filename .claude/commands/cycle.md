@@ -14,14 +14,14 @@ Start the cycle for **chapter $1** of DDIA.
    table, scope notes and open questions (§5), and whether chapter $1 is a
    design-problem cycle (§6).
 
-3. Create `explainers/chNN.md` if it doesn't exist: the heading
-   `# <chapter title>, explained`, then a comment holding the audience (a
-   competent engineer who hasn't read DDIA), the constraint (no jargon
-   undefined in the same document) and the Feynman steps: write it from what
-   you understand first; where it stalls or reaches for jargon, that's a gap,
-   so go back to the book or the notes, then rewrite it simpler. For chapters
-   1–3, add that Connections is scored against systems they've built (rubric
-   dimension 5). No other content.
+3. Create `debriefs/chNN.md` if it doesn't exist: the heading
+   `# <chapter title>: explain debrief`, then a comment holding the phase 5
+   steps. Explain the chapter out loud to a non-technical person and ask them
+   to stop you whenever they're lost. Afterwards, list each question you
+   fumbled (stalled on, got wrong, or could only answer with jargon): the
+   question as they asked it, what you said, and the book's answer with its
+   heading from `notes/chNN.md`. Then add each to `review/queue.md`. No other
+   content.
 
    Leave `notes/chNN.md` alone. The learner copies chapter $1's headings in
    from the book as they read. You don't know the 2nd edition's headings, so

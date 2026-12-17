@@ -21,7 +21,8 @@ step:
 3. **Build** (3.0h checkpoint) — deliberately unpolished; MVP before moving on
 4. **Quiz** (0.75h) — closed-book, closed-notes quiz with Claude, drawn from
    the notes
-5. **Explain** (1.0h) — Feynman write-up, no undefined jargon
+5. **Explain** (1.0h) — talk the chapter through with a non-technical person,
+   then debrief the questions you fumbled
 6. **Review** (0.5h) — spaced repetition
 
 ## The spine
@@ -38,7 +39,7 @@ chapter 14 has no build and trades it for an essay and a design problem.
 |---|---|
 | `/cycle N` | Scaffold chapter N — files, build goal, timebox |
 | `/quiz N` | Closed-book quiz from your notes, four escalating tiers |
-| `/grade explainer N` · `problem N` · `mock N` | Score against the rubric |
+| `/grade problem N` · `mock N` | Score against the rubric |
 | `/review` · `/review exam` | Work the spaced-repetition queue · cumulative exam |
 | `/interview N` · `/interview mock N` | Design problem or mock, Claude as interviewer |
 | `/close N` | Verify phases, record hours, publish the one-pager, hand off |
@@ -48,7 +49,7 @@ chapter 14 has no build and trades it for an essay and a design problem.
 ```
 plan/         the design doc
 notes/        chNN.md — one file per chapter, notes under the book's own headings
-explainers/   Feynman write-ups
+debriefs/     notes from the explain conversations
 diagrams/     optional images, linked from the notes
 builds/       code — kvstore/ is the spine; Claude never writes here
 harness/      Claude-written scaffolding around builds, if any

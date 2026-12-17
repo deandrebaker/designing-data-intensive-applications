@@ -1,6 +1,6 @@
 # DDIA Learning Plan — Design
 
-**Date:** 2026-09-13 (remapped 2026-09-13 for the 2nd edition; revised 2026-09-26 after review; chapter cycle reworked 2026-11-01 for per-section recall notes)
+**Date:** 2026-09-13 (remapped 2026-09-13 for the 2nd edition; revised 2026-09-26 after review; chapter cycle reworked 2026-11-01 for per-section recall notes; explain phase reworked 2026-12-16 as a spoken conversation)
 **Author:** deandrebaker (with Claude)
 **Status:** Approved design, scaffolded
 **Edition:** 2nd (Kleppmann & Riccomini, Feb 2026) — 14 chapters
@@ -32,8 +32,9 @@ By the end of the plan:
    a git tag per chapter so its evolution is readable as a diff.
 2. All fourteen chapters in `notes/chNN.md`, every section first written from
    memory, then revised on a full reread.
-3. Fourteen Feynman explainers graded against a rubric, ending on three
-   chapters in a row with no dimension scored 2 or below.
+3. All fourteen chapters explained out loud to a non-technical listener,
+   each followed by a debrief: every question fumbled is answered from the
+   book and queued for review.
 4. Seven design problems plus eight timed mock interviews, at least two of the
    mocks with a human interviewer, each with a written post-mortem.
 5. A spaced-repetition queue that has been worked continuously, and a
@@ -48,7 +49,7 @@ failure modes *before* naming the components.
 Each chapter budgets **10.75 hours**: about 12–13 days at 6h/week, or 9–10
 days at 8h/week. Retrieval comes before review at every step: each section is
 recalled before the chapter is reread, and the quiz comes before the
-explainer.
+explain conversation.
 
 The budgets are first guesses. `/close` records actual hours per phase in
 `PROGRESS.md`, and after chapter 3 the budgets are re-set from three chapters
@@ -60,7 +61,7 @@ of real numbers.
 | 2 | **Reread** | 2.0h | Read the whole chapter again, book open, and fix the notes as you go: what's wrong, what's missing, what's muddled. |
 | 3 | **Build (timeboxed)** | 3.0h | The chapter's Go exercise. Unpolished by design — the goal is to hit the wall the chapter describes. When the 3h box expires, stop and write in `NOTES.md` where you got stuck and what's left, then keep going until the build's MVP is done (§5). The timebox is a checkpoint, not a cutoff. |
 | 4 | **Quiz (with Claude, closed-book)** | 0.75h | `/quiz N`, with the book and the notes shut. Questions come from your notes, and the last tier attacks your build. Misses, plus 3–5 core items for the chapter, go into the retrieval queue. |
-| 5 | **Explain (Feynman)** | 1.0h | `explainers/chNN.md`, aimed at a competent engineer who has not read DDIA. Write it from what you understand first. Wherever it stalls or reaches for jargon, that's a gap: go back to the book or your notes, then rewrite it simpler. Constraint: no jargon you cannot define in the same document. |
+| 5 | **Explain (out loud)** | 1.0h | Explain the chapter in conversation to a non-technical person (a friend, partner or family member) and ask them to stop you whenever they're lost. Their questions find the gaps: wherever you stall, or can only answer with jargon, you don't understand it yet. Afterwards, write a short debrief in `debriefs/chNN.md`: each question you fumbled, what you said, and the book's answer with its heading. Each one also goes into `review/queue.md`. |
 | 6 | **Spaced review** | 0.5h | Work the due items in `review/queue.md` cold. |
 
 The seven cycles listed in §6 also carry a design problem: 45 minutes timed,
@@ -234,7 +235,7 @@ cycles count chapters, not weeks (§10).
 ├── PROGRESS.md            # cycle tracker, phase checkboxes, dates, hours
 ├── plan/                  # this design doc
 ├── notes/chNN.md          # one per chapter: the book's headings, your notes under each
-├── explainers/chNN.md     # Feynman write-ups
+├── debriefs/chNN.md       # notes from the explain conversations
 ├── diagrams/              # optional images, linked from the notes
 ├── builds/                # all yours: Claude reviews, never writes
 │   ├── ch01-row-vs-column/
@@ -249,7 +250,7 @@ cycles count chapters, not weeks (§10).
 └── .claude/
     ├── settings.json      # denies Claude's file edits under builds/
     ├── commands/          # /cycle /quiz /grade /review /interview /close
-    └── rubrics/           # explainer + design-problem rubrics
+    └── rubrics/           # design-problem rubric
 ```
 
 ## 10. Tooling
@@ -258,25 +259,16 @@ cycles count chapters, not weeks (§10).
 
 | Command | Behaviour |
 |---------|-----------|
-| `/cycle N` | Scaffold chapter N: create the explainer stub, update `PROGRESS.md`, state the build goal and timebox, restate any open question from §5. Stops if chapter N−1 isn't closed. |
+| `/cycle N` | Scaffold chapter N: create the explain-debrief stub, update `PROGRESS.md`, state the build goal and timebox, restate any open question from §5. Stops if chapter N−1 isn't closed. |
 | `/quiz N` | Closed-book, closed-notes quiz drawn from your notes, in four escalating tiers: **recall** the mechanism → **apply** it to a scenario → **argue** the tradeoff → **adversarial** (e.g. "your chapter 6 replication drops writes under this partition; why, and what did the book tell you that you ignored?"). Every miss, plus 3–5 core items, goes into `review/queue.md`. |
-| `/grade explainer N` / `problem N` / `mock N` | Score against the relevant rubric, with specific textual evidence for every score. |
+| `/grade problem N` / `mock N` | Score against the design-problem rubric, with specific textual evidence for every score. |
 | `/review` | Pull due items from the retrieval queue and quiz them cold; update intervals. `/review exam` runs the cumulative exam (§7). |
 | `/interview N` / `/interview mock N` | Claude plays interviewer for a design problem or mock, revealing requirements only when asked. |
 | `/close N` | Verify every phase is done, record actual hours, log any slip, tag spine chapters, publish the reference one-pager, hand off. |
 
-### Rubrics
+### Rubric
 
-**Explainer rubric** — five dimensions, scored 1–5, evidence required per score:
-
-1. **Mechanism accuracy** — is the described mechanism actually how it works?
-2. **Tradeoff articulation** — is the cost named, not just the benefit?
-3. **Jargon discipline** — is every term used also defined in the document?
-4. **Failure-mode awareness** — what breaks, and under what conditions?
-5. **Connection to prior chapters** — does it link to what came before? For
-   chapters 1–3, connections to systems you've built count.
-
-**Design-problem rubric** — five dimensions, scored 1–5:
+**Design-problem rubric** — five dimensions, scored 1–5, evidence required per score:
 
 1. **Requirements clarification** — were constraints and scale established first?
 2. **Data model & access patterns** — driven by reads/writes, not by habit?
@@ -290,8 +282,9 @@ cycles count chapters, not weeks (§10).
 truth for the item format and interval rules. In short:
 
 - **Sources:** `/quiz` misses; 3–5 core items per chapter added by `/quiz`
-  whether hit or missed, so a clean chapter still gets reviewed; and anything
-  `/grade` finds materially wrong. Corrections made during the reread aren't
+  whether hit or missed, so a clean chapter still gets reviewed; questions
+  fumbled in the explain conversation, which you add from the debrief; and
+  anything `/grade` finds materially wrong. Corrections made during the reread aren't
   tracked separately: the quiz is what tests whether they stuck.
 - **Answer key:** each item carries a `ref` (chapter + heading from
   `notes/chNN.md`) and a one-line `key` in your own words, so `/review` scores
@@ -347,7 +340,8 @@ authoritative text; in short, it instructs Claude to:
 | Open-ended slippage — with no deadline, the plan drifts indefinitely | Actual hours and slips are logged every cycle, and the budgets are re-set after chapter 3, so the projected end date stays honest |
 | Per-section recall quietly turns into note-taking with the book open, because recall is uncomfortable | It comes first, before the fun part (the build); `/quiz` is closed-book and closed-notes, so transcribed notes show up immediately as a bad session |
 | Chapter 10 (Raft) overruns badly | Scope settled in its scope note before the chapter starts; the schedule slides rather than the build shrinking |
-| Grading drifts encouraging over time | Rubrics demand textual evidence per score; a score changes mid-session only when Claude misread text written before the grade; scores are tracked across all fourteen chapters in `PROGRESS.md` for you to read as a trend |
+| Grading drifts encouraging over time | Rubrics demand textual evidence per score; a score changes mid-session only when Claude misread text written before the grade; scores are tracked in `PROGRESS.md` for you to read as a trend |
+| The explain conversation stays comfortable: a polite listener doesn't push, so the gaps never surface | Ask them to interrupt whenever they're lost. A debrief with no fumbled questions is a warning that the conversation stayed shallow, not proof the chapter is solid |
 | Claude corrects toward the 1st edition, or invents a citation | Citations only from headings in `notes/chNN.md`; `/quiz` draws its questions from your notes, not Claude's memory of the book; corrections made without the book open are tagged `verify`; the book outranks Claude |
 | Motivation decay around chapters 9–10, the hardest stretch | These are also the highest-payoff chapters; the compounding spine means quitting there leaves a visibly unfinished system |
 
@@ -358,4 +352,4 @@ authoritative text; in short, it instructs Claude to:
   Bigtable, Spanner) are optional extensions after chapter 14.
 - Covering system design topics DDIA does not cover (CDNs, API gateway design,
   mobile sync). Those are gaps to close after the book, not during it.
-- Public writing. Explainers are for the learner and for grading, not publication.
+- Public writing. The debriefs are working notes for the learner, not publication.

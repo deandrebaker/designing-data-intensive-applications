@@ -1,12 +1,13 @@
 # Retrieval queue
 
-Spaced-repetition items, worked by `/review`. They come from three places:
+Spaced-repetition items, worked by `/review`. They come from four places:
 
 - `/quiz` misses
 - 3–5 core items per chapter, added at the end of `/quiz` whether they were
   hit or missed — otherwise a clean chapter is never asked again
-- anything `/grade` finds materially wrong in an explainer, design problem or
-  mock
+- questions fumbled in the explain conversation, which the learner adds from
+  the debrief in `debriefs/chNN.md`, after looking each up in the book
+- anything `/grade` finds materially wrong in a design problem or mock
 
 ## Cycles
 
@@ -26,7 +27,7 @@ on them for the cumulative exam at the start of the interview block.
 
 ## Format
 
-Every command that writes here uses exactly this:
+Everything written here, by a command or by the learner, uses exactly this:
 
 ```
 - [ch04] What does compaction actually reclaim, and what does it cost while running?
