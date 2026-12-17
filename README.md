@@ -47,7 +47,7 @@ chapter 14 has no build and trades it for an essay and a design problem.
 
 ```
 plan/         the design doc
-notes/        ddia.md — every chapter's notes, under the book's own headings
+notes/        chNN.md — one file per chapter, notes under the book's own headings
 explainers/   Feynman write-ups
 diagrams/     optional images, linked from the notes
 builds/       code — kvstore/ is the spine; Claude never writes here

@@ -23,7 +23,7 @@ Start the cycle for **chapter $1** of DDIA.
    1–3, add that Connections is scored against systems they've built (rubric
    dimension 5). No other content.
 
-   Leave `notes/ddia.md` alone. The learner copies chapter $1's headings in
+   Leave `notes/chNN.md` alone. The learner copies chapter $1's headings in
    from the book as they read. You don't know the 2nd edition's headings, so
    any heading you wrote would be a guess.
 
@@ -43,7 +43,7 @@ Start the cycle for **chapter $1** of DDIA.
 5. Then tell them, briefly:
    - the chapter's title
    - the rhythm for phase 1: read one section, shut the book, write its notes
-     in `notes/ddia.md` under its heading copied exactly; the reread at the
+     in `notes/chNN.md` under its heading copied exactly; the reread at the
      end of the chapter is where they get fixed
    - the build goal in one or two sentences, and its 3.0h timebox — a
      checkpoint, not a cutoff (plan §4)

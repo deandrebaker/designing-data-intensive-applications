@@ -8,9 +8,9 @@ never shortens a cycle.
 
 1. **Confirm every phase is done.** Check chapter $1's checklist in
    `PROGRESS.md` against the files:
-   - Read & recall, Reread — chapter $1's section of `notes/ddia.md` has
-     notes under its headings. Whether the reread happened isn't visible in
-     the file, so ask if it isn't ticked.
+   - Read & recall, Reread — chapter $1's notes, `notes/chNN.md`, have
+     notes under their headings. Whether the reread happened isn't visible
+     in the file, so ask if it isn't ticked.
    - Build — the build's `NOTES.md` says where they got stuck. Spine chapters:
      the scope note exists, and the learner confirms its MVP is done.
    - Quiz — ticked, and chapter $1 has items in `review/queue.md`.
@@ -41,7 +41,7 @@ never shortens a cycle.
 
 5. **Publish the reference one-pager** (plan §10): the chapter's mechanism
    drawn properly, its failure modes, a tradeoff table. Build it only from
-   chapter $1's section of `notes/ddia.md` and any diagrams it links. Anything
+   chapter $1's notes, `notes/chNN.md`, and any diagrams they link. Anything
    not in their files stays out — filling gaps from your memory of the book
    would put your errors into their review material. Publish it as an artifact
    and add its link to the chapter's cycle log entry.

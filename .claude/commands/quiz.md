@@ -5,9 +5,9 @@ argument-hint: <chapter number>
 
 Quiz the learner on **chapter $1**. This is phase 4. It's
 closed-book and closed-notes: say so at the start, and hold the line if they
-try to look something up mid-session, `notes/ddia.md` included.
+try to look something up mid-session, `notes/` included.
 
-Read chapter $1's section of `notes/ddia.md` first. It is the source for
+Read `notes/chNN.md`, chapter $1's notes, first. It is the source for
 tiers 1–3: ask about what they wrote, spread across the chapter's headings,
 and score answers against the notes rather than your memory of the book,
 which is mostly the 1st edition. Tiers 2 and 3 take a note further, into a

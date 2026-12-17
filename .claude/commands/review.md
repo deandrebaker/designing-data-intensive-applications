@@ -26,7 +26,7 @@ argument, run the cumulative exam instead (below).
 5. Where an item is missed twice running, don't just requeue it. Point at its
    `ref` and the chapter's reference one-pager (linked in `PROGRESS.md`'s
    cycle log), and suggest they rewrite that heading's notes from memory, then
-   compare them with `notes/ddia.md` — repeated misses usually mean the mental
+   compare them with `notes/chNN.md` — repeated misses usually mean the mental
    model is missing, not the fact.
 
 6. For each item still tagged `verify`, remind the learner to check its key against

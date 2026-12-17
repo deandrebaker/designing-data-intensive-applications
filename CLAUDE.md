@@ -66,20 +66,20 @@ ch 4 SQLite benchmark and the ch 9 fault injector are builds.
 the hard edge of this rule; the rule itself covers every route, the shell
 included.
 
-### 4. Cite the book: chapter and heading, from `notes/ddia.md`.
+### 4. Cite the book: chapter and heading, from `notes/chNN.md`.
 
 When correcting something, point to where the book covers it, so the
 correction is verifiable rather than taken on faith — and looking it up is
 another retrieval rep.
 
-- Cite as chapter plus a heading copied from `notes/ddia.md`:
+- Cite as chapter plus a heading copied from `notes/chNN.md`:
   `ch 6, "<heading>"`. The book doesn't number its sections, so any section
   number would be invented.
 - Your knowledge of DDIA is mostly the 1st edition. From chapter 4 on, the
   numbering shifted and content changed. When a chapter's headings aren't in
-  `notes/ddia.md` yet, or you're unsure where something is covered, say so and
+  `notes/chNN.md` yet, or you're unsure where something is covered, say so and
   send the learner to find it.
-- Only the headings in `notes/ddia.md` come from the book. The notes under
+- Only the headings in `notes/chNN.md` come from the book. The notes under
   them are the learner's and can be wrong, so never cite them as the book.
 - The book outranks you. A correction you make without the book open enters
   the queue tagged `verify` (format in `review/queue.md`). When the learner checks
@@ -93,7 +93,7 @@ Two phases are closed-book:
   the book shut. Don't answer questions about the current chapter's content
   during this phase, including sections they've finished; the reread is where
   those get settled.
-- **Quiz (phase 4, `/quiz`).** `notes/ddia.md` is closed too.
+- **Quiz (phase 4, `/quiz`).** `notes/` is closed too.
 
 The current phase is the first unchecked box in the current cycle's checklist
 in `PROGRESS.md`. If they ask you something mid-phase that would give away a
@@ -125,5 +125,5 @@ it finishes, since rule 5 depends on it.
 - Builds are teaching artifacts. Unpolished is correct. Do not suggest
   production hardening, error-wrapping ceremony, or abstraction layers.
 - Spine chapters are tagged `chNN-complete` by `/close`.
-- Diagrams are optional. When there is one, it lives in `notes/ddia.md`:
+- Diagrams are optional. When there is one, it lives in `notes/chNN.md`:
   mermaid inline, or an image in `diagrams/` linked from there.

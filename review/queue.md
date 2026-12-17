@@ -30,12 +30,12 @@ Every command that writes here uses exactly this:
 
 ```
 - [ch04] What does compaction actually reclaim, and what does it cost while running?
-  ref: ch04 "<heading copied from notes/ddia.md>"
+  ref: ch04 "<heading copied from notes/ch04.md>"
   key: <one line, in the learner's own words>
   due: 5 | interval: 1 | misses: 1
 ```
 
-- `ref` — the chapter and a heading from `notes/ddia.md`. Append ` verify` when
+- `ref` — the chapter and a heading from `notes/chNN.md`. Append ` verify` when
   the key rests on a correction Claude made without the book open. The learner
   checks it against the book and drops the tag; if the book disagrees, the
   book wins and the key is rewritten.

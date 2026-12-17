@@ -183,3 +183,7 @@ Running notes — slips, decisions, anything that changes the plan.
   → 10.75h. Ch 1 is converted: its notes are in `notes/ddia.md`, and the old
   `notes/ch01-trade-offs.md` is in git history (881e7dd). Build ticked: done
   Oct 1.
+- **2026-12-16** — `notes/ddia.md` split into one file per chapter,
+  `notes/ch01.md` to `notes/ch14.md`, with headings promoted a level so each
+  chapter title is its file's `#`. Its preamble is now `notes/README.md`.
+  References in `CLAUDE.md`, the plan, the commands and the queue updated.

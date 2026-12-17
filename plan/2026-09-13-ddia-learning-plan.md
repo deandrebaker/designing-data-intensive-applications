@@ -30,7 +30,7 @@ By the end of the plan:
 
 1. A working toy distributed key-value store in Go, built incrementally, with
    a git tag per chapter so its evolution is readable as a diff.
-2. All fourteen chapters in `notes/ddia.md`, every section first written from
+2. All fourteen chapters in `notes/chNN.md`, every section first written from
    memory, then revised on a full reread.
 3. Fourteen Feynman explainers graded against a rubric, ending on three
    chapters in a row with no dimension scored 2 or below.
@@ -56,7 +56,7 @@ of real numbers.
 
 | # | Phase | Budget | Output |
 |---|-------|--------|--------|
-| 1 | **Read & recall (closed-book)** | 3.5h | One section at a time: read the text under one heading, shut the book, then copy the heading into `notes/ddia.md` exactly and write that section's notes under it from memory. Then the next section. No note-taking with the book open — transcription feels productive and teaches little. Where something confuses you, mark it and move on; the reread settles it. A diagram is optional. |
+| 1 | **Read & recall (closed-book)** | 3.5h | One section at a time: read the text under one heading, shut the book, then copy the heading into `notes/chNN.md` exactly and write that section's notes under it from memory. Then the next section. No note-taking with the book open — transcription feels productive and teaches little. Where something confuses you, mark it and move on; the reread settles it. A diagram is optional. |
 | 2 | **Reread** | 2.0h | Read the whole chapter again, book open, and fix the notes as you go: what's wrong, what's missing, what's muddled. |
 | 3 | **Build (timeboxed)** | 3.0h | The chapter's Go exercise. Unpolished by design — the goal is to hit the wall the chapter describes. When the 3h box expires, stop and write in `NOTES.md` where you got stuck and what's left, then keep going until the build's MVP is done (§5). The timebox is a checkpoint, not a cutoff. |
 | 4 | **Quiz (with Claude, closed-book)** | 0.75h | `/quiz N`, with the book and the notes shut. Questions come from your notes, and the last tier attacks your build. Misses, plus 3–5 core items for the chapter, go into the retrieval queue. |
@@ -233,9 +233,9 @@ cycles count chapters, not weeks (§10).
 ├── CLAUDE.md              # tutor rules: withhold explanation until attempt
 ├── PROGRESS.md            # cycle tracker, phase checkboxes, dates, hours
 ├── plan/                  # this design doc
-├── notes/ddia.md          # all notes: the book's headings, your notes under each
+├── notes/chNN.md          # one per chapter: the book's headings, your notes under each
 ├── explainers/chNN.md     # Feynman write-ups
-├── diagrams/              # optional images, linked from notes/ddia.md
+├── diagrams/              # optional images, linked from the notes
 ├── builds/                # all yours: Claude reviews, never writes
 │   ├── ch01-row-vs-column/
 │   ├── ch02-latency-harness/
@@ -294,7 +294,7 @@ truth for the item format and interval rules. In short:
   `/grade` finds materially wrong. Corrections made during the reread aren't
   tracked separately: the quiz is what tests whether they stuck.
 - **Answer key:** each item carries a `ref` (chapter + heading from
-  `notes/ddia.md`) and a one-line `key` in your own words, so `/review` scores
+  `notes/chNN.md`) and a one-line `key` in your own words, so `/review` scores
   against your corrected understanding rather than Claude's memory of the book.
 - **Intervals:** a cycle is a chapter number; the interview weeks are cycles
   15–18. Leitner-style: a miss returns next cycle; a hit moves 1 → 2 → 4
@@ -304,7 +304,7 @@ truth for the item format and interval rules. In short:
 ### Citations
 
 DDIA doesn't number its sections, and Claude's knowledge of the book is mostly
-the 1st edition, whose chapter numbers and content differ. `notes/ddia.md` is
+the 1st edition, whose chapter numbers and content differ. `notes/chNN.md` is
 organized under the 2nd edition's headings, copied from the book. Claude cites
 only a chapter plus a heading from it, never the notes under the heading, says
 so when it isn't sure where something is covered, and yields to the book when
@@ -334,7 +334,7 @@ authoritative text; in short, it instructs Claude to:
 2. **Grade honestly**, with quoted evidence, and hold scores under pushback.
 3. **Never write build code** anywhere in `builds/`, backed by a permissions
    deny rule.
-4. **Cite the book** as chapter + heading from `notes/ddia.md`, and defer to the
+4. **Cite the book** as chapter + heading from `notes/chNN.md`, and defer to the
    book over its own memory.
 5. **Respect the closed-book phases.**
 6. **Let the schedule slide** rather than cut a phase.
@@ -348,7 +348,7 @@ authoritative text; in short, it instructs Claude to:
 | Per-section recall quietly turns into note-taking with the book open, because recall is uncomfortable | It comes first, before the fun part (the build); `/quiz` is closed-book and closed-notes, so transcribed notes show up immediately as a bad session |
 | Chapter 10 (Raft) overruns badly | Scope settled in its scope note before the chapter starts; the schedule slides rather than the build shrinking |
 | Grading drifts encouraging over time | Rubrics demand textual evidence per score; a score changes mid-session only when Claude misread text written before the grade; scores are tracked across all fourteen chapters in `PROGRESS.md` for you to read as a trend |
-| Claude corrects toward the 1st edition, or invents a citation | Citations only from headings in `notes/ddia.md`; `/quiz` draws its questions from your notes, not Claude's memory of the book; corrections made without the book open are tagged `verify`; the book outranks Claude |
+| Claude corrects toward the 1st edition, or invents a citation | Citations only from headings in `notes/chNN.md`; `/quiz` draws its questions from your notes, not Claude's memory of the book; corrections made without the book open are tagged `verify`; the book outranks Claude |
 | Motivation decay around chapters 9–10, the hardest stretch | These are also the highest-payoff chapters; the compounding spine means quitting there leaves a visibly unfinished system |
 
 ## 13. Non-goals
