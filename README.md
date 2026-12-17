@@ -1,57 +1,82 @@
 # Designing Data-Intensive Applications
 
-A structured read of *Designing Data-Intensive Applications*, 2nd edition
-(Kleppmann & Riccomini, Feb 2026 — 14 chapters), with notes, builds, and
-practice problems. Depth first; interview practice is how the depth gets
-tested, not the goal.
+This repository holds a structured study of *Designing Data-Intensive
+Applications*, 2nd edition, by Martin Kleppmann and Chris Riccomini (February
+2026). The book has 14 chapters, and each one gets notes, a build, and
+practice problems. The goal is depth of understanding. Interview practice
+tests that depth; it isn't the goal itself.
 
-**Started Sep 14, 2026; baseline end Mar 13, 2027.** No hard deadline — the
-schedule slides rather than anything getting cut. Full design:
-[`plan/2026-09-13-ddia-learning-plan.md`](plan/2026-09-13-ddia-learning-plan.md).
-Live status: [`PROGRESS.md`](PROGRESS.md).
+The study started on September 14, 2026, and its baseline end date is March
+13, 2027. There's no hard deadline: when a chapter runs long, you move the
+schedule later instead of cutting a phase.
 
-## The cycle
+For the full design, see the
+[learning plan](plan/2026-09-13-ddia-learning-plan.md). For live status, see
+the [progress tracker](PROGRESS.md).
 
-Each chapter budgets 10.75 hours. Retrieval comes before review at every
-step:
+## Chapter cycle
 
-1. **Read & recall** (3.5h) — one section at a time, then *book shut* and
-   write its notes from memory
-2. **Reread** (2.0h) — the whole chapter again, fixing the notes as you go
-3. **Build** (3.0h checkpoint) — deliberately unpolished; MVP before moving on
-4. **Quiz** (0.75h) — closed-book, closed-notes quiz with Claude, drawn from
-   the notes
-5. **Explain** (1.0h) — talk the chapter through with a non-technical person,
-   then debrief the questions you fumbled
-6. **Review** (0.5h) — spaced repetition
+Each chapter runs through six phases, with a budget of 10.75 hours. The
+phases put retrieval before review: you recall each section before you
+reread it, and you take the quiz before you explain the chapter.
 
-## The spine
+The following table lists the phases in order:
 
-Chapters 4–10 and 13 compound into one Go toy distributed key-value store in
-[`builds/kvstore/`](builds/kvstore/) — storage engine, wire format,
-replication, sharding, transactions, fault injection, Raft, CDC. Each chapter
-stress-tests the last. Chapters 1, 2, 3, 11 and 12 get standalone builds;
-chapter 14 has no build and trades it for an essay and a design problem.
+| Phase | Budget (hours) | What you do |
+|---|---|---|
+| 1. Read and recall | 3.5 | Read one section, shut the book, and write that section's notes from memory. Repeat for each section. |
+| 2. Reread | 2.0 | Read the whole chapter again, and fix the notes as you go. |
+| 3. Build | 3.0 | Work on the chapter's build, which is meant to be unpolished. The budget is a checkpoint, not a cutoff: finish the minimum viable product (MVP) before you move on. |
+| 4. Quiz | 0.75 | With the book and your notes closed, answer a quiz that Claude draws from your notes. |
+| 5. Explain | 1.0 | Explain the chapter out loud to a non-technical person, and then write a debrief of the questions you fumbled. |
+| 6. Review | 0.5 | Work through the due items in the spaced-repetition queue. |
+
+## Build spine
+
+Chapters 4 through 10 and chapter 13 build on one Go project: a toy
+distributed key-value store in [`builds/kvstore/`](builds/kvstore/). Across
+those chapters, the store gains a storage engine, a wire format,
+replication, sharding, transactions, fault injection, Raft consensus, and
+change data capture. Each chapter stress-tests the work of the chapter
+before it.
+
+Chapters 1, 2, 3, 11, and 12 have standalone builds. Chapter 14 has no
+build. Instead, it has a written critique of a real system's data practices
+and a design problem.
 
 ## Commands
 
-| | |
+The repository defines the following Claude Code slash commands:
+
+| Command | What it does |
 |---|---|
-| `/cycle N` | Scaffold chapter N — files, build goal, timebox |
-| `/quiz N` | Closed-book quiz from your notes, four escalating tiers |
-| `/grade problem N` · `mock N` | Score against the rubric |
-| `/review` · `/review exam` | Work the spaced-repetition queue · cumulative exam |
-| `/interview N` · `/interview mock N` | Design problem or mock, Claude as interviewer |
-| `/close N` | Verify phases, record hours, publish the one-pager, hand off |
+| `/cycle CHAPTER_NUMBER` | Starts a chapter's cycle: scaffolds its files and sets the build goal and timebox. |
+| `/quiz CHAPTER_NUMBER` | Runs a closed-book quiz from your notes, in four escalating tiers. |
+| `/grade problem CHAPTER_NUMBER` | Scores a chapter's design problem against the rubric. |
+| `/grade mock MOCK_NUMBER` | Scores a mock interview against the rubric. |
+| `/review` | Works through the spaced-repetition queue. |
+| `/review exam` | Runs the cumulative closed-book exam. |
+| `/interview CHAPTER_NUMBER` | Runs a chapter's design problem, with Claude as the interviewer. |
+| `/interview mock MOCK_NUMBER` | Runs a mock interview, with Claude as the interviewer. |
+| `/close CHAPTER_NUMBER` | Verifies every phase, records hours, publishes the chapter's reference one-pager, and hands off to the next chapter. |
 
-## Layout
+Replace the following:
 
-```
-plan/         the design doc
-notes/        chNN.md — one file per chapter, notes under the book's own headings
-debriefs/     notes from the explain conversations
-builds/       code — kvstore/ is the spine; Claude never writes here
-harness/      Claude-written scaffolding around builds, if any
-problems/     design problems + mocks, with graded feedback
-review/       spaced-repetition queue
-```
+- `CHAPTER_NUMBER`: the chapter number, from 1 to 14. For `/grade problem`
+  and `/interview`, use a chapter that has a design problem: 3, 5, 7, 9, 11,
+  13, or 14.
+- `MOCK_NUMBER`: the mock interview number, from 1 to 8.
+
+## Repository layout
+
+The repository has the following top-level folders:
+
+| Folder | Contents |
+|---|---|
+| `plan/` | The design doc for the learning plan. |
+| `notes/` | One file per chapter, named `chNN.md`, with your notes under the book's own headings. |
+| `debriefs/` | One file per chapter, with the debrief from each explain conversation. |
+| `builds/` | Build code. `kvstore/` is the spine. Claude reviews this code but never writes it. |
+| `harness/` | Throwaway scaffolding that Claude writes around a build when you ask for it. Claude creates the folder the first time. |
+| `problems/` | Your answers to design problems and mock interviews, each with your post-mortem. |
+| `review/` | The spaced-repetition queue. |

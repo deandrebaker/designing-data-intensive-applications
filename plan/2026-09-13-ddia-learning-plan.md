@@ -57,7 +57,7 @@ of real numbers.
 
 | # | Phase | Budget | Output |
 |---|-------|--------|--------|
-| 1 | **Read & recall (closed-book)** | 3.5h | One section at a time: read the text under one heading, shut the book, then copy the heading into `notes/chNN.md` exactly and write that section's notes under it from memory. Then the next section. No note-taking with the book open — transcription feels productive and teaches little. Where something confuses you, mark it and move on; the reread settles it. |
+| 1 | **Read and recall (closed-book)** | 3.5h | One section at a time: read the text under one heading, shut the book, then copy the heading into `notes/chNN.md` exactly and write that section's notes under it from memory. Then the next section. No note-taking with the book open — transcription feels productive and teaches little. Where something confuses you, mark it and move on; the reread settles it. |
 | 2 | **Reread** | 2.0h | Read the whole chapter again, book open, and fix the notes as you go: what's wrong, what's missing, what's muddled. |
 | 3 | **Build (timeboxed)** | 3.0h | The chapter's Go exercise. Unpolished by design — the goal is to hit the wall the chapter describes. When the 3h box expires, stop and write in `NOTES.md` where you got stuck and what's left, then keep going until the build's MVP is done (§5). The timebox is a checkpoint, not a cutoff. |
 | 4 | **Quiz (with Claude, closed-book)** | 0.75h | `/quiz N`, with the book and the notes shut. Questions come from your notes, and the last tier attacks your build. Misses, plus 3–5 core items for the chapter, go into the retrieval queue. |

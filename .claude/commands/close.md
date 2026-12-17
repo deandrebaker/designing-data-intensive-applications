@@ -8,7 +8,7 @@ never shortens a cycle.
 
 1. **Confirm every phase is done.** Check chapter $1's checklist in
    `PROGRESS.md` against the files:
-   - Read & recall, Reread — chapter $1's notes, `notes/chNN.md`, have
+   - Read and recall, Reread — chapter $1's notes, `notes/chNN.md`, have
      notes under their headings. Whether the reread happened isn't visible
      in the file, so ask if it isn't ticked.
    - Build — the build's `NOTES.md` says where they got stuck. Spine chapters:

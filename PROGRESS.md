@@ -44,7 +44,7 @@ cycles without a design problem, the design-problem line is plain text
 ("- Design problem — n/a"), not a box.
 
 ```
-- [ ] 1. Read & recall (3.5h)  — per section: read it, CLOSED BOOK, write its notes
+- [ ] 1. Read and recall (3.5h) — per section: read it, CLOSED BOOK, write its notes
 - [ ] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
 - [ ] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck; spine: scope note first, MVP done
 - [ ] 4. Quiz (0.75h)          — /quiz N, CLOSED BOOK and notes
@@ -59,7 +59,7 @@ cycles without a design problem, the design-problem line is plain text
 Filled in by `/close`. After chapter 3, compare against the budget and re-set
 it (plan §4).
 
-| Ch | Read & recall | Reread | Build | Quiz | Explain | Review | Problem | Total | Days |
+| Ch | Read and recall | Reread | Build | Quiz | Explain | Review | Problem | Total | Days |
 |----|---------------|--------|-------|------|---------|--------|---------|-------|------|
 | *Budget* | 3.5 | 2.0 | 3.0 | 0.75 | 1.0 | 0.5 | 1.25 | 10.75 (+1.25) | — |
 | 1 | | | | | | | | | |
@@ -121,7 +121,7 @@ criterion 5.
 
 ### Ch 1 — Trade-Offs in Data Systems Architecture (started Sep 14, 2026)
 
-- [x] 1. Read & recall (3.5h)  — per section: read it, CLOSED BOOK, write its notes
+- [x] 1. Read and recall (3.5h) — per section: read it, CLOSED BOOK, write its notes
 - [x] 2. Reread (2.0h)         — whole chapter, book open; fix the notes as you go
 - [ ] 3. Build (3.0h checkpoint) — NOTES.md on where I got stuck
 - [ ] 4. Quiz (0.75h)          — /quiz 1, CLOSED BOOK and notes
@@ -151,7 +151,7 @@ Running notes — slips, decisions, anything that changes the plan.
   from `plan/toc.md`, and `builds/` is protected by a deny rule. New `/close`
   and `/interview` commands; actual-hours, mock-interview and exam tracking
   added here.
-- **2026-11-01** — Chapter cycle reworked. Read and Distill become Read &
+- **2026-11-01** — Chapter cycle reworked. Read and Distill become Read and
   recall (each section's notes written from memory right after reading it)
   and Reread (the whole chapter again, fixing the notes as you go). The quiz
   now comes before the explainer and draws its questions from the notes. All

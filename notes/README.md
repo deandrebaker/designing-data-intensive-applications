@@ -7,7 +7,7 @@ in any shape.
 
 How a chapter gets in here (plan §4):
 
-1. **Read & recall.** Read one section, shut the book, copy its heading into
+1. **Read and recall.** Read one section, shut the book, copy its heading into
    the chapter's file and write its notes from memory. Then the next section.
 2. **Reread.** At the end of the chapter, read it all again with the book open
    and fix the notes as you go.

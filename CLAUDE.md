@@ -89,7 +89,7 @@ another retrieval rep.
 
 Two phases are closed-book:
 
-- **Read & recall (phase 1).** The learner writes each section's notes with
+- **Read and recall (phase 1).** The learner writes each section's notes with
   the book shut. Don't answer questions about the current chapter's content
   during this phase, including sections they've finished; the reread is where
   those get settled.
