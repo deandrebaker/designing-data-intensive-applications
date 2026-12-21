@@ -8,15 +8,38 @@ Timebox: 3.0h hard stop. Unpolished is correct.
 
 ## Context
 
-- A page is a fixed-length block of consecutive data that is loaded from storage.
-- Both row and column stores store tabular data.
-- Tabular data consists of cells (individual values) that are organized into a two-dimensional grid of rows and columns.
-- In a row store, cells that belong to the same row are stored consecutively. Because the data types of the cells in the row are usually not all the same, compression techniques are usually not effective for reducing storage. This prioritizes loading as many full rows as possible whenever a page is loaded, so iterating row by row requires less loads. However, iterating column by column will require multiple loads if the entire dataset does not fit on a single page.
-  - Loading a single row requires one page load if the row fits on a page.
-  - Loading a single column requires multiple page loads if the dataset does not fit on a page.
-- In a column store, cells that belong to the same column are stored consecutively. Because the data type of the column is fixed, compression techniques can be used to store the same amount of data in with less space. This prioritizes loading as many full columns as possible whenever a page is loaded, so iterating through full columns requires less loads. However, iterating row by row will require multiple loads if the entire dataset does not fit on a single page.
-  - Loading a single row requires multiple page loads if the dataset does not fit on a page.
-  - Loading a single column requires one page load if the column fits on a page.
+### Disk
+
+- Disk: A computer's long-term storage.
+- A disk reads bytes of data in fixed-size chunks, called blocks, which are usually 4-16 KB each.
+
+### Data Store
+
+- Data store: Any place where data is kept so it can be saved, found and used again later.
+- A data store can be a database, plain file, spreadsheet, in-memory cache, or cloud storage.
+- Functions of a data store include:
+  - Persist data
+  - Retrieve persisted data
+
+### Tabular data
+
+- Tabular data: Data that consists of cells (individual values) that are organized into a two-dimensional grid of rows (records) and columns (fields).
+
+### Row Store
+
+- Row store: A data store that keeps cells in the same row consecutively on disk.
+- A row store is optimized for online transactional processing (OLAP), which includes performing reads and writes on whole rows very frequently.
+- Because cells in the same row are stored consecutively, a row store can quickly and cheaply read and write a whole row.
+- Because cells in the same row can have different types, a row store cannot use compression techniques for storing data efficiently, and vectorized processing to speed up processing data.
+- If the row size is less than or equal to the block size, then an entire row is stored on a single block, while an entire column is partially stored on every block in the store.
+
+### Column Store
+
+- Column store: A data store that keeps cells in the same column consecutively on disk.
+- A row store is optimized for analytical transaction processing (OLAP), which includes performing aggregate queries across many rows and few columns.
+- Because cells in the same row are not stored, a column store cannot quickly and cheaply read and write a whole row.
+- Because cells in the same column can have the same types, a column store can use compression techniques for storing data efficiently, and vectorized processing to speed up processing data.
+- If every column size is less than or equal to the block size, then an entire column can be stored on a single block, while an entire row is partially stored on every block in the store.
 
 ## Hypothesis
 
