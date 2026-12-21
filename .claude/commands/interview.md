@@ -7,10 +7,10 @@ Run `$ARGUMENTS` as a live, timed design interview. You are the interviewer.
 Rule 1 applies at full strength: no teaching until it's over.
 
 - `N` → chapter N's design problem (plan §6). Answer file:
-  `problems/chNN-<slug>.md`.
+  `problems/chNN-SLUG.md`.
 - `mock N` → mock N of the interview block (plan §7). Pick a problem from the
   standard system design question bank that no earlier mock or §6 problem has
-  used (check `PROGRESS.md`). Answer file: `problems/mockNN-<slug>.md`.
+  used (check `PROGRESS.md`). Answer file: `problems/mockNN-SLUG.md`.
 
 ## The requirements you hold back
 

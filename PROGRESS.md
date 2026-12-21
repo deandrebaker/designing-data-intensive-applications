@@ -80,7 +80,7 @@ it (plan §4).
 ## Design problem scores
 
 Dimensions: requirements / data model / failure modes / tradeoffs / estimation.
-Answers in `problems/chNN-<slug>.md`.
+Answers in `problems/chNN-SLUG.md`.
 
 | Problem | Reqs | Model | Failures | Tradeoffs | Estimation | Mean |
 |---------|------|-------|----------|-----------|------------|------|
@@ -95,7 +95,7 @@ Answers in `problems/chNN-<slug>.md`.
 ## Mock interviews
 
 Interview block, cycles 15–18 (plan §7). At least two with a human
-interviewer. Answers in `problems/mockNN-<slug>.md`.
+interviewer. Answers in `problems/mockNN-SLUG.md`.
 
 | # | Problem | Interviewer | Reqs | Model | Failures | Tradeoffs | Estimation | Mean | Biggest gap |
 |---|---------|-------------|------|-------|----------|-----------|------------|------|-------------|

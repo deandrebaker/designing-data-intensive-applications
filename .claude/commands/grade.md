@@ -5,9 +5,9 @@ argument-hint: problem <N> | mock <N>
 
 Grade `$ARGUMENTS`.
 
-- `problem N` → grade `problems/chNN-<slug>.md`, chapter N's design problem,
+- `problem N` → grade `problems/chNN-SLUG.md`, chapter N's design problem,
   against `.claude/rubrics/design-problem.md`
-- `mock N` → grade `problems/mockNN-<slug>.md` against
+- `mock N` → grade `problems/mockNN-SLUG.md` against
   `.claude/rubrics/design-problem.md`
 
 ## How to grade

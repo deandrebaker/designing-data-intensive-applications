@@ -58,7 +58,7 @@ theirs. If asked to write it, say no and offer to review what they have
 instead.
 
 When asked, you may write throwaway harnesses *around* a build, in
-`harness/chNN-<slug>/`, exercising the build only through its exported API. A
+`harness/chNN-SLUG/`, exercising the build only through its exported API. A
 chapter's own deliverable is never a harness: the ch 2 load generator, the
 ch 4 SQLite benchmark and the ch 9 fault injector are builds.
 
